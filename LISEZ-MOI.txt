@@ -1,0 +1,37 @@
+ÉCLAT D’IVOIRE — SITE BOUTIQUE
+================================
+
+OUVRIR LE SITE
+- Ouvrir index.html dans un navigateur.
+- Pour publier : envoyer le dossier complet eclat-divoire sur Netlify, Vercel ou un hébergement statique.
+- Conserver le dossier images/ à côté de index.html.
+
+CONFIGURATION OBLIGATOIRE AVANT LES COMMANDES
+1. Ouvrir index.html dans VS Code.
+2. Rechercher : const WA_NUMBER="2250000000000";
+3. Remplacer par le numéro WhatsApp réel au format international, sans +, espaces ni tirets.
+   Exemple de format : 2250700000000 (exemple fictif, à remplacer).
+4. Enregistrer et tester une commande sur téléphone.
+
+INFORMATIONS À VÉRIFIER AVANT PUBLICATION
+- Les prix et descriptions des produits dans le tableau P du script.
+- L'adresse exacte du point de retrait et le lien Google Maps.
+- Les horaires d'ouverture et les modalités de livraison.
+- Le numéro WhatsApp du vendeur.
+
+IMAGES À REMPLACER
+Les images actuelles sont dans images/. Les chemins sont centralisés dans l'objet IMG au début du script.
+Conserver les noms de fichiers ou modifier les chemins correspondants dans IMG.
+
+FONCTIONNALITÉS
+- Catalogue organisé par catégories.
+- Panier avec ajout, retrait et modification des quantités.
+- Calcul automatique du total des articles.
+- Formulaire court avec livraison ou retrait.
+- Récapitulatif de commande envoyé vers WhatsApp.
+- Mise en page responsive mobile, tablette et ordinateur.
+
+À SAVOIR
+- Le site ne traite pas de paiement en ligne : la commande est transmise au vendeur sur WhatsApp.
+- Les frais de livraison ne sont pas ajoutés au total car aucun tarif n'a été fourni.
+- Le panier est conservé en mémoire pendant la session du navigateur, pas entre deux visites.

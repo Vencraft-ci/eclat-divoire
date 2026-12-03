@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#FAF8F2"><script>document.documentElement.className+=" js"</script>
+<title>Éclat d’Ivoire — Cosmétiques, Abidjan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#FAF8F3;--surface:#FFFFFF;--ink:#29251F;--muted:#77736B;--gold:#B18A54;--gold-soft:#E9DDC8;--sage:#84917A;--line:#EAE5DC;--ph1:#F5F0E7;--ph2:#E9E0D2;--on-ink:#FBF8F1;
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:110px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;letter-spacing:-.01em}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* top strip */
+.strip{display:flex;justify-content:space-between;gap:12px;padding:10px 0;font-size:13px;color:var(--muted)}
+.strip a{display:inline-flex;gap:6px;align-items:center;color:inherit;text-decoration:none}
+.strip svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2}
+/* hero */
+.hero{padding:28px 0 36px;display:grid;gap:28px}
+.brand{font-family:var(--serif);font-size:20px;font-weight:700;display:flex;align-items:center;gap:10px}
+.brand i{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#F3DC8F,var(--gold));display:grid;place-items:center;font-style:normal;font-size:14px;color:#0F1B3D}
+.hero h1{font-size:clamp(38px,9vw,72px);line-height:1.02;max-width:12ch;margin-top:22px}
+.hero h1 span{display:block;color:var(--gold);font-style:italic;font-weight:400}
+.hero p{max-width:44ch;color:var(--muted);margin:18px 0 24px}
+.cta{display:inline-block;background:var(--ink);color:var(--on-ink);border:0;border-radius:999px;padding:14px 26px;font-weight:600;text-decoration:none}
+.hero-img{position:relative;border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:4/5;max-width:420px;width:100%;justify-self:center}
+.sun{position:absolute;right:-30px;top:-30px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,var(--gold-soft),transparent 70%);pointer-events:none}
+@media(min-width:820px){.hero{grid-template-columns:1.2fr .8fr;align-items:center;padding:48px 0 56px}}
+.promises{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.promises b{color:var(--sage);font-weight:600}
+/* placeholder */
+.ph{position:relative;width:100%;height:100%;background:linear-gradient(160deg,var(--ph1),var(--ph2));display:grid;place-items:center;text-align:center;padding:10px;overflow:hidden}
+.ph code{font:500 11px/1.3 ui-monospace,Menlo,monospace;color:var(--muted);background:var(--surface);padding:4px 8px;border-radius:6px;word-break:break-all}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* category nav */
+nav.cats{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.cats .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav.cats a{flex:none;padding:9px 16px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:500;font-size:14px;background:var(--surface);transition:background .2s,color .2s}
+nav.cats a.on{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+/* sections */
+section.cat{padding:44px 0 8px}
+.cat-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
+.cat-head h2{font-size:30px}.cat-head p{margin:0;color:var(--muted);font-size:14px;max-width:34ch;text-align:right}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:560px){.grid{grid-template-columns:repeat(2,1fr)}}@media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .img{aspect-ratio:1/1}
+.card .body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:18px;line-height:1.25}
+.card .desc{margin:0;color:var(--muted);font-size:14px;flex:1}
+.card .row{display:flex;align-items:center;justify-content:space-between;margin-top:10px;gap:10px}
+.price{font-weight:600;font-size:17px}.price small{font-weight:400;color:var(--muted);font-size:12px}
+.add{background:transparent;border:1.5px solid var(--ink);border-radius:999px;padding:9px 16px;font-weight:600;font-size:14px;transition:background .2s,color .2s}
+.add:hover,.add.done{background:var(--ink);color:var(--on-ink)}
+.coffret .card{border-color:var(--gold)}
+.tag{font-size:12px;color:var(--gold);font-weight:600}
+/* floating cart */
+.fab{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--ink);color:var(--on-ink);border:0;border-radius:999px;padding:15px 26px;font-weight:600;box-shadow:0 10px 28px rgba(15,27,61,.35);display:flex;gap:10px;align-items:center;white-space:nowrap;transition:transform .25s}
+.fab.bump{transform:translateX(-50%) scale(1.06)}
+.fab svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+/* sheets */
+.veil{position:fixed;inset:0;background:rgba(8,13,32,.55);z-index:50;opacity:0;pointer-events:none;transition:opacity .25s}
+.veil.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bg);border-radius:24px 24px 0 0;max-height:92vh;overflow:auto;transform:translateY(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);padding:22px 20px calc(24px + env(safe-area-inset-bottom,0px));max-width:560px;margin:0 auto}
+.sheet.open{transform:none}
+.sheet h2{font-size:24px;margin-bottom:4px}
+.close{position:absolute;right:14px;top:14px;border:0;background:var(--surface);width:34px;height:34px;border-radius:50%;font-size:18px}
+.line{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.line .t{flex:1;font-size:14px;line-height:1.3}.line .t b{display:block;font-weight:600}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--surface)}
+.total{display:flex;justify-content:space-between;font-family:var(--serif);font-size:22px;padding:16px 0 4px}
+fieldset{border:0;padding:0;margin:18px 0 0}
+legend,label{font-size:13px;font-weight:600;margin-bottom:6px;display:block}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg label{margin:0;font-weight:500;font-size:14px;border:1.5px solid var(--line);border-radius:14px;padding:12px;background:var(--surface);cursor:pointer;display:flex;gap:8px;align-items:center}
+.seg input{accent-color:var(--ink)}
+.seg label:has(input:checked){border-color:var(--ink)}
+input[type=text],input[type=tel],textarea{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px}
+textarea{min-height:76px;resize:vertical}
+.go{width:100%;background:var(--gold);color:#0F1B3D;border:0;border-radius:999px;padding:16px;font-weight:700;margin-top:6px}
+.sug{display:flex;gap:10px;margin-top:16px}.sug button{flex:1;padding:13px;border-radius:999px;font-weight:600}
+.sug .y{background:var(--ink);color:var(--on-ink);border:0}.sug .n{background:transparent;border:1.5px solid var(--line)}
+pre.ticket{white-space:pre-wrap;font:13px/1.6 ui-monospace,Menlo,monospace;background:var(--surface);border:1px dashed var(--gold);border-radius:14px;padding:16px;margin:14px 0}
+.hidden{display:none}
+footer{padding:40px 0 20px;color:var(--muted);font-size:14px;text-align:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body{background:radial-gradient(900px 520px at 88% -4%,#FBEFCB 0,transparent 60%),var(--bg)}
+.logo{display:block;width:min(250px,64vw);height:auto;mix-blend-mode:multiply;margin:-4px 0 0 -8px}
+.hero-vis{position:relative;justify-self:center;width:100%;max-width:420px}.hero-img{max-width:none}.hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+.chip{position:absolute;width:104px;height:104px;border-radius:50%;object-fit:cover;border:4px solid var(--bg);box-shadow:0 8px 24px rgba(15,27,61,.15);background:#fff}.c1{left:-14px;bottom:70px}.c2{right:-10px;bottom:-14px}
+.card{transition:box-shadow .25s}.card:hover{box-shadow:0 14px 34px rgba(15,27,61,.09)}
+.card .img{background:#fff;border-bottom:1px solid var(--line)}.card .img img{width:100%;height:100%;display:block}.price small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.line{gap:14px}.line img{width:64px;height:64px;border-radius:12px;object-fit:cover;background:#fff;border:1px solid var(--line)}.line .t span{color:var(--muted);font-size:13px}
+.qty{border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:2px}.qty button{border:0;background:transparent}
+.rm{border:0;background:none;color:var(--muted);font-size:12px;text-decoration:underline;padding:0;margin-top:4px}
+.back{border:0;background:none;color:var(--muted);padding:0;margin-bottom:8px;font-size:14px}
+.empty{text-align:center;color:var(--muted);padding:30px 0}.sum{margin-top:14px}.sum .grand{display:flex;justify-content:space-between;font-family:var(--serif);font-size:24px;margin-bottom:14px}
+.sugimg{width:96px;height:96px;object-fit:cover;border-radius:16px;margin-bottom:10px;border:1px solid var(--line)}
+.shop{display:grid;gap:24px;padding:48px 20px 8px;align-items:center}.shop-img{border-radius:24px;overflow:hidden;aspect-ratio:4/3}.shop-img img{width:100%;height:100%;object-fit:cover;display:block}.shop h2{font-size:30px}.shop p{color:var(--muted)}
+.pin{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);margin-right:12px}.pin svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2}.loc{display:flex;align-items:center;margin-top:8px}
+@media(min-width:820px){.shop{grid-template-columns:1fr 1fr;gap:48px}}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.js .rv.l{transform:translateX(-32px)}.js .rv.r{transform:translateX(32px)}.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}}
+section.cat{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:28px 18px 22px;margin-top:28px}
+section.cat:nth-of-type(even){background:#FBF4E2}
+section.cat.coffret{background:linear-gradient(160deg,#FFF8E3,#F4E3B4);border-color:var(--gold-soft)}
+@media(min-width:700px){section.cat{padding:36px 32px 30px}}
+.chip{animation:float 6s ease-in-out infinite}.c2{animation-delay:-3s}@keyframes float{50%{margin-top:-8px}}
+.add,.cta,.go,.fab,nav.cats a,.card,.card .img img{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,background .2s,color .2s,border-color .3s,filter .2s}
+.add:active,.go:active{transform:scale(.97)}
+@media(hover:hover){.card:hover{transform:translateY(-5px);border-color:var(--gold)}.card:hover .img img{transform:scale(1.05)}
+.cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(15,27,61,.2)}.go:hover{filter:brightness(1.06)}
+.fab:hover{transform:translateX(-50%) translateY(-2px)}nav.cats a:hover{border-color:var(--gold)}}
+
+/* ÉCLAT D'IVOIRE — finition éditoriale et responsive */
+body{background:var(--bg);padding-bottom:108px}
+.wrap{max-width:1180px;padding-left:clamp(16px,3vw,34px);padding-right:clamp(16px,3vw,34px)}
+.strip{padding:12px 0 10px;font-size:11px;letter-spacing:.035em;text-transform:uppercase}
+.strip a{font-weight:700;color:var(--ink)}
+.hero{padding:28px 0 42px;gap:clamp(22px,5vw,72px)}
+.logo{width:min(220px,58vw);margin:0 0 22px -5px}
+.hero h1{font-size:clamp(43px,6.4vw,78px);line-height:.94;letter-spacing:-.025em;max-width:10.5ch;font-weight:500}
+.hero h1 span{color:var(--gold);margin-top:5px}
+.hero p{font-size:14px;line-height:1.9;max-width:43ch;margin:20px 0 26px}
+.cta{background:var(--ink);border-radius:3px;padding:14px 24px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.hero-img{border-radius:190px 190px 8px 8px;aspect-ratio:4/4.8;max-width:390px;background:#F0EADF}
+.hero-img img{filter:saturate(.92)}
+.chip{width:94px;height:94px;border-radius:50%;border:5px solid var(--bg);box-shadow:0 10px 30px rgba(41,37,31,.12)}
+.c1{left:-28px;bottom:68px}.c2{right:-24px;bottom:-18px}
+.promises{justify-content:center;gap:10px 32px;padding:17px 0;border-color:var(--line);font-size:11px;letter-spacing:.025em;text-transform:uppercase}
+.promises b{color:var(--gold);font-weight:700}
+nav.cats{top:env(safe-area-inset-top,0px);background:rgba(250,248,243,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav.cats .wrap{gap:7px;padding-top:12px;padding-bottom:12px}
+nav.cats a{border:1px solid transparent;background:transparent;border-radius:3px;padding:9px 14px;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+nav.cats a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+section.cat{background:transparent!important;border:0!important;border-radius:0!important;padding:42px 0 16px;margin-top:0;border-bottom:1px solid var(--line)!important}
+section.cat:nth-of-type(even){background:transparent!important}
+section.cat.coffret{background:transparent!important}
+.cat-head{align-items:end;margin-bottom:20px}
+.cat-head h2{font-size:clamp(32px,4vw,44px);font-weight:500;line-height:1}
+.cat-head p{font-size:12px;letter-spacing:.025em}
+.grid{gap:clamp(10px,2vw,22px);grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:transparent;border:0;border-radius:0;overflow:visible;min-width:0}
+.card .img{aspect-ratio:1/1;border:0;border-radius:4px;overflow:hidden;background:#F1EEE8}
+.card .img img{object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.card .body{padding:12px 1px 6px;gap:7px}
+.card h3{font-family:var(--sans);font-size:clamp(12px,1.3vw,15px);line-height:1.45;font-weight:600;letter-spacing:-.02em}
+.card .desc{font-size:11px;line-height:1.6;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .row{align-items:center;gap:6px;margin-top:6px;flex-wrap:wrap}
+.price{font-size:13px;font-weight:700;letter-spacing:-.02em}
+.price small{font-size:10px;letter-spacing:0;margin-top:2px}
+.add{border:1px solid var(--ink);border-radius:3px;padding:8px 10px;font-size:10px;letter-spacing:.035em;text-transform:uppercase;white-space:nowrap}
+.add:hover,.add.done{background:var(--ink);color:#fff}
+.tag{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.shop{padding-top:62px;padding-bottom:22px;gap:28px}
+.shop-img{border-radius:4px;aspect-ratio:5/4;background:#eee}
+.shop h2{font-size:42px;font-weight:500}
+.shop p{font-size:13px;line-height:1.85}
+.loc{font-size:12px;color:var(--muted)}
+.pin{width:38px;height:38px;border-radius:3px;background:var(--ink)}
+footer{padding:42px 0 24px!important;font-size:11px!important;line-height:2;color:var(--muted)}
+footer strong{font-family:var(--serif);font-size:25px;font-weight:600;color:var(--ink)}
+.fab{left:auto;right:clamp(14px,3vw,34px);transform:none;bottom:calc(18px + env(safe-area-inset-bottom,0px));border-radius:3px;padding:14px 20px;background:var(--ink);font-size:12px;letter-spacing:.02em;box-shadow:0 12px 32px rgba(41,37,31,.18)}
+.fab.bump{transform:scale(1.04)}
+.sheet{border-radius:10px 10px 0 0;box-shadow:0 -18px 60px rgba(41,37,31,.12);background:var(--bg);padding:26px 22px calc(24px + env(safe-area-inset-bottom,0px))}
+.sheet h2{font-size:32px;font-weight:500}
+.line{border-color:var(--line)}
+.line img{border-radius:4px;border:0;background:#F0EADF}
+.qty{border-radius:4px}
+.qty button{width:28px;height:28px}
+.total,.sum .grand{font-family:var(--serif);font-size:30px}
+.seg label{border-radius:4px;font-size:12px;line-height:1.5}
+input[type=text],input[type=tel],textarea{border-radius:4px;border:1px solid var(--line);font-size:13px}
+.go{border-radius:3px;background:var(--ink);color:#fff;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.sug{display:none}
+pre.ticket{font:12px/1.7 var(--sans);border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(min-width:560px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.card .body{padding-top:14px}}
+@media(min-width:900px){.hero{padding:54px 0 60px}.hero-img{max-width:420px}.grid{grid-template-columns:repeat(4,minmax(0,1fr))}section.cat{padding-top:54px}.sheet{bottom:24px;border-radius:10px;max-height:calc(100vh - 48px)}}
+@media(max-width:380px){.wrap{padding-left:14px;padding-right:14px}.cat-head{display:block}.cat-head p{text-align:left;margin-top:6px}.card .desc{font-size:10px}.add{padding:8px 8px;font-size:9px}.price{font-size:12px}.hero h1{font-size:42px}.fab{right:12px;padding:13px 15px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.chip{animation:none}.card,.card .img img,.fab{transition:none}}
+
+
+/* CORRECTIF SCROLL & ALIGNEMENT — navigation stable, défilement naturel */
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { overflow-x: clip; }
+nav.cats {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  width: 100%;
+  padding-top: env(safe-area-inset-top, 0px);
+  background: rgba(250,248,243,.96);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  isolation: isolate;
+}
+nav.cats .wrap {
+  max-width: 100%;
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+  scrollbar-width: none;
+}
+nav.cats .wrap::-webkit-scrollbar { display: none; }
+nav.cats a { flex: 0 0 auto; }
+section.cat { scroll-margin-top: 82px; }
+#shop, .shop, footer { min-width: 0; }
+.grid {
+  width: min(100%, 820px);
+  margin-inline: auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  align-items: start;
+  gap: clamp(14px, 2.8vw, 28px);
+}
+.card { min-width: 0; width: 100%; }
+.card:last-child:nth-child(odd) { grid-column: 1 / -1; width: min( calc((100% - clamp(14px, 2.8vw, 28px)) / 2), 396px ); justify-self: center; }
+.card .img { width: 100%; aspect-ratio: 1 / 1; }
+.card .img img { width: 100%; height: 100%; object-fit: cover; }
+.card h3, .card .desc, .card .price { overflow-wrap: anywhere; }
+.card .row { justify-content: space-between; }
+.add { min-height: 36px; }
+.hero-vis, .hero, .promises, .shop, .cat-head { min-width: 0; }
+.chip.c1 { left: clamp(-18px, -2vw, -8px); }
+.chip.c2 { right: clamp(-16px, -2vw, -8px); }
+.fab { max-width: calc(100vw - 28px); }
+@media (max-width: 380px) {
+  .grid { gap: 12px; }
+  .card:last-child:nth-child(odd) { width: min(calc((100% - 12px) / 2), 100%); }
+  .card .body { padding-top: 10px; }
+  .card h3 { font-size: 11px; }
+  .card .desc { font-size: 10px; }
+  .add { font-size: 9px; padding: 8px 7px; }
+}
+@media (min-width: 900px) {
+  .grid { width: min(100%, 820px); grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card { transition: transform .32s ease, box-shadow .32s ease; }
+  .card .img img { transition: transform .65s cubic-bezier(.2,.7,.2,1); }
+  .add, .cta, .go, .fab, nav.cats a { transition: transform .24s ease, background-color .24s ease, color .24s ease, box-shadow .24s ease; }
+  .add:active, .cta:active, .go:active { transform: scale(.97); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .rv { opacity: 1; transform: none; }
+  .chip { animation: none; }
+}
+
+
+/* DESIGN SYSTEM V2 — palette plus vivante, fiches produits régulières */
+:root{
+  --bg:#FAF8F2;
+  --surface:#FFFFFF;
+  --ink:#354B3C;
+  --muted:#716F67;
+  --gold:#C77D61;          /* accent terracotta */
+  --gold-soft:#EAD4C8;
+  --sage:#84977B;
+  --line:#E8E4DA;
+  --ph1:#F4F0E7;
+  --ph2:#E9E3D7;
+  --on-ink:#FFFFFF;
+}
+body{background:var(--bg);color:#302A25}
+.hero h1 span,.tag,.promises b{color:var(--gold)}
+.cta,.fab,.go,.pin{background:var(--ink);color:#fff}
+.add{background:var(--ink);color:#fff;border:1px solid var(--ink)}
+.add:hover,.add.done{background:#26392D;color:#fff}
+nav.cats a.on{background:var(--ink);border-color:var(--ink);color:#fff}
+:focus-visible{outline-color:var(--gold)}
+
+/* Même cadre et même traitement pour chaque photo produit */
+.card .img{
+  width:100%;
+  aspect-ratio:1/1;
+  height:auto;
+  overflow:hidden;
+  border-radius:8px;
+  background:#F2EFE8;
+  border:1px solid #EEE9DF;
+}
+.card .img img{
+  display:block;
+  width:100%;
+  height:100%;
+  aspect-ratio:1/1;
+  object-fit:contain !important;
+  object-position:center;
+  padding:8px;
+  background:#F2EFE8;
+}
+
+/* Hauteurs de texte harmonisées : prix et bouton restent sur la même ligne */
+.card{height:100%;min-width:0;display:flex;flex-direction:column}
+.card .body{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  padding:14px 12px 14px;
+  gap:7px;
+}
+.card h3{
+  min-height:2.9em;
+  margin:0;
+  font-family:var(--sans);
+  font-size:clamp(11px,1.25vw,14px);
+  line-height:1.45;
+  font-weight:700;
+  letter-spacing:-.015em;
+  overflow-wrap:break-word;
+  hyphens:auto;
+}
+.card .desc{
+  min-height:4.65em;
+  max-height:4.65em;
+  margin:0;
+  color:#716F67;
+  font-size:12px;
+  line-height:1.55;
+  display:-webkit-box;
+  -webkit-line-clamp:3;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+.card .row{
+  display:flex;
+  flex-direction:row;
+  flex-wrap:nowrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:7px;
+  width:100%;
+  min-width:0;
+  margin-top:auto;
+  padding-top:12px;
+}
+.card .price{
+  display:block;
+  flex:1 1 auto;
+  min-width:0;
+  white-space:nowrap;
+  font-size:clamp(11px,1.2vw,14px);
+  line-height:1.25;
+  font-weight:800;
+  color:var(--ink);
+  letter-spacing:-.025em;
+}
+.card .price small{
+  display:block;
+  margin-top:4px;
+  color:#77736B;
+  font-size:10px;
+  line-height:1.25;
+  font-weight:500;
+  white-space:normal;
+}
+.card .add{
+  flex:0 0 auto;
+  min-height:38px;
+  min-width:76px;
+  padding:9px 11px;
+  border-radius:5px;
+  font-family:var(--sans);
+  font-size:10px;
+  line-height:1;
+  font-weight:700;
+  letter-spacing:0;
+  text-transform:none;
+  white-space:nowrap;
+}
+.card .tag{min-height:1.2em;color:#A95F48}
+
+/* Espaces de lecture : rien ne touche les bords des sections */
+section.cat{padding-inline:clamp(4px,1vw,12px)!important}
+.cat-head{padding-inline:4px;margin-bottom:24px}
+.cat-head p{line-height:1.6;color:#716F67}
+.grid{align-items:stretch;gap:clamp(12px,2.4vw,24px)}
+.card .body{border-radius:0 0 8px 8px}
+.shop{padding-inline:clamp(18px,3vw,34px)}
+
+/* Cohérence des éléments d'interface */
+.fab{box-shadow:0 10px 28px rgba(53,75,60,.20)}
+.sheet{color:#302A25}
+.go{background:var(--ink);color:#fff}
+input[type=text],input[type=tel],textarea{padding:14px}
+
+@media(max-width:420px){
+  .grid{gap:12px}
+  .card .body{padding:12px 9px 12px;gap:6px}
+  .card h3{font-size:11px;min-height:3.05em}
+  .card .desc{font-size:10.5px;line-height:1.5;min-height:4.5em;max-height:4.5em}
+  .card .row{gap:5px;padding-top:10px}
+  .card .price{font-size:11px}
+  .card .price small{font-size:9px}
+  .card .add{min-width:68px;min-height:36px;padding:8px 8px;font-size:9px}
+  .card .img img{padding:6px}
+}
+@media(min-width:560px){
+  .card .body{padding:15px 13px 14px}
+  .card h3{font-size:13px}
+  .card .desc{font-size:12px}
+  .card .add{font-size:11px;min-width:82px}
+}
+@media(prefers-reduced-motion:reduce){
+  .card,.card .img img,.add,.fab,.cta,.go{transition:none!important}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="strip">
+    <a href="https://maps.google.com/?q=Abidjan+Côte+d'Ivoire" target="_blank" rel="noopener" aria-label="Voir Abidjan sur Google Maps"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Abidjan</a>
+    <span>Ouvert tous les jours, 8h30 à 20h30</span>
+  </div>
+  <header class="hero">
+    <div style="position:relative">
+      <img class="logo" data-i="logo" alt="Éclat d’Ivoire">
+      <h1>Des soins pensés pour le soleil d’Abidjan <span>et votre éclat.</span></h1>
+      <p>Hydratation, douceur et éclat pour le visage, le corps et les cheveux. Des formules adaptées aux peaux et aux cheveux sous climat tropical.</p>
+      <a class="cta" href="#visage">Découvrir les soins</a>
+    </div>
+    <div class="hero-vis"><div class="hero-img"><img data-i="v2" alt="Sérum hydratant à l’aloe vera"></div><img class="chip c1" data-i="v3" alt="Crème de jour éclat"><img class="chip c2" data-i="b3" alt="Huile sèche corps"></div>
+  </header>
+  <div class="promises"><span><b>Livraison</b> à domicile ou au bureau</span><span><b>Retrait</b> sur place</span><span><b>Commande</b> envoyée par WhatsApp</span></div>
+</div>
+
+<nav class="cats" aria-label="Catégories"><div class="wrap" id="catnav"></div></nav>
+<main class="wrap" id="shop"></main>
+<section class="wrap shop" id="boutique"><div class="shop-img"><img data-i="shop" alt="Rayons de la boutique Éclat d’Ivoire"></div><div><h2>La boutique</h2><p>Passez nous voir, ou commandez en ligne et retirez sur place sans adresse à renseigner.</p><p>Ouvert tous les jours<br><b style="color:var(--ink)">8h30 – 20h30</b></p><div class="loc"><a class="pin" href="https://maps.google.com/?q=Abidjan+Côte+d'Ivoire" target="_blank" rel="noopener" aria-label="Voir Abidjan sur Google Maps"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a>Abidjan, Côte d’Ivoire</div></div></section>
+<footer class="wrap"><strong>Éclat d’Ivoire</strong><br>Abidjan, Côte d’Ivoire · 8h30–20h30, 7j/7<br><small>Une attention délicate, de la sélection à la commande.</small></footer>
+
+<button class="fab" id="fab" aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span id="fabtxt">Mon panier (0) • 0 FCFA</span></button>
+<div class="veil" id="veil"></div>
+
+<div class="sheet" id="cartSheet" role="dialog" aria-modal="true" aria-label="Mon panier">
+  <button class="close" data-close aria-label="Fermer">×</button>
+  <div id="st1"><h2>Mon panier</h2><div id="lines"></div>
+    <div class="sum" id="sum"><div class="grand"><span>Total</span><span id="tot"></span></div><button class="go" id="next">Passer commande</button></div></div>
+  <div id="st2" class="hidden"><button class="back" id="back">Retour au panier</button><h2>Vos informations</h2>
+  <form id="form" onsubmit="return false">
+    <fieldset><legend>Mode de réception</legend><div class="seg">
+      <label><input type="radio" name="mode" value="Livraison" checked>Livraison à domicile / bureau</label>
+      <label><input type="radio" name="mode" value="Retrait">Retrait sur place</label></div></fieldset>
+    <div id="addr" style="margin-top:14px">
+      <label for="ville">Ville / Quartier</label><input type="text" id="ville" placeholder="Abidjan, Cocody Riviera">
+      <label for="rep">Repère / Adresse</label><input type="text" id="rep" placeholder="Près de la pharmacie…"></div>
+    <label for="nom">Nom complet</label><input type="text" id="nom" autocomplete="name">
+    <label for="tel">Téléphone / WhatsApp</label><input type="tel" id="tel" autocomplete="tel" placeholder="07 XX XX XX XX">
+    <label for="note">Précisions / Conseils</label><textarea id="note" placeholder="Peau sensible, appeler avant livraison, emballage cadeau…"></textarea>
+    <p id="err" style="color:#B3261E;font-size:13px;margin:0 0 8px" class="hidden"></p>
+    <button class="go" id="order">Commander maintenant</button></form></div>
+  <div id="done" class="hidden"><h2>Récapitulatif</h2>
+    <p style="color:var(--muted);margin:6px 0">Envoyez-le sur WhatsApp pour confirmer votre commande.</p>
+    <pre class="ticket" id="ticket"></pre>
+    <a class="go" id="wa" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">Envoyer sur WhatsApp</a></div>
+</div>
+
+<script>
+const WA_NUMBER="2250000000000"; // À CONFIGURER : indicatif pays + numéro, sans + ni espaces
+const IMG={"v1": {"s": "images/visage-gel-nettoyant-doux-eclat.jpg", "f": "cover"}, "v2": {"s": "images/visage-serum-hydratant-hyaluronique-aloe.jpg", "f": "cover"}, "v3": {"s": "images/visage-creme-jour-eclat-protection.jpg", "f": "cover"}, "b1": {"s": "images/corps-lait-hydratant-karite-miel.jpg", "f": "cover"}, "b2": {"s": "images/corps-gommage-sucre-argan.jpg", "f": "cover"}, "b3": {"s": "images/corps-huile-seche-satinee.jpg", "f": "cover"}, "h1": {"s": "images/cheveux-shampooing-fortifiant-sans-sulfate.jpg", "f": "cover"}, "h2": {"s": "images/cheveux-masque-nourrissant-reparateur.jpg", "f": "cover"}, "h3": {"s": "images/cheveux-huile-capillaire-croissance.jpg", "f": "cover"}, "k1": {"s": "images/coffret-routine-visage-eclat.jpg", "f": "contain"}, "k2": {"s": "images/coffret-douceur-corps-bain.jpg", "f": "cover"}, "k3": {"s": "images/coffret-cheveux-forts-brillants.jpg", "f": "contain"}, "logo": {"s": "images/logo-eclat-divoire.jpg", "f": "cover"}, "shop": {"s": "images/boutique-rayons.jpg", "f": "cover"}};
+const CATS=[
+ {id:"visage",name:"Soins du Visage",sub:"Nettoyer, hydrater, protéger.",note:"Rituel du matin"},
+ {id:"corps",name:"Soins du Corps",sub:"Une peau douce et satinée.",note:""},
+ {id:"cheveux",name:"Soins des Cheveux",sub:"Force, nutrition et brillance.",note:""},
+ {id:"coffrets",name:"Coffrets",sub:"Le rituel complet, prix doux.",note:""}];
+const P=[
+ {id:"v1",c:"visage",n:"Gel Nettoyant Doux Éclat",p:6500,v:"Visage & corps",d:"Gel nettoyant exfoliant aux microbilles de bambou et à l’acide salicylique. Tous types de peau.",s:"v2"},
+ {id:"v2",c:"visage",n:"Sérum Hydratant Acide Hyaluronique & Aloe Vera",p:9500,v:"30 ml",d:"Acide hyaluronique 3 % et extrait d’aloe vera pour une hydratation intense.",s:"v3"},
+ {id:"v3",c:"visage",n:"Crème de Jour Éclat & Protection",p:11000,v:"SPF 15",d:"Anti-taches, unifie et lisse le teint. Tous types de peau.",s:"v2"},
+ {id:"b1",c:"corps",n:"Lait Corporel Hydratant Beurre de Karité & Miel",p:10000,v:"400 ml",d:"Protège et nourrit, au parfum de miel. Tous types de peau.",s:"b3"},
+ {id:"b2",c:"corps",n:"Gommage Corporel Sucre & Huile d’Argan",p:8000,v:"150 ml",d:"Exfolie et laisse la peau douce. Idéal pour les peaux sèches.",s:"b1"},
+ {id:"b3",c:"corps",n:"Huile Sèche Satinée Corps",p:9000,v:"150 ml",d:"Toucher sec, lisse le grain de peau, hydratation 24 h.",s:"b1"},
+ {id:"h1",c:"cheveux",n:"Shampooing Fortifiant Sans Sulfate",p:7500,v:"300 ml",d:"Sans sulfate ni silicone, au lupin blanc. Pour cheveux fatigués.",s:"h2"},
+ {id:"h2",c:"cheveux",n:"Masque Nourrissant Réparateur Intense",p:9500,v:"250 g",d:"Nutrition profonde, toucher doux et brillance dès la première application.",s:"h3"},
+ {id:"h3",c:"cheveux",n:"Huile Capillaire Croissance & Brillance",p:7000,v:"250 ml",d:"6 huiles essentielles et 6 huiles végétales pour stimuler la pousse.",s:"h2"},
+ {id:"k1",c:"coffrets",n:"Coffret Routine Visage Éclat",p:24000,tag:"Rituel éclat",d:"Sérum anti-taches, crème de visage, gel de douche, lait de corps et savon."},
+ {id:"k2",c:"coffrets",n:"Coffret Douceur Corps & Bain",p:23000,tag:"5 pièces",d:"Gel douche, lait corps, shampooing, après-shampooing et crème mains au karité."},
+ {id:"k3",c:"coffrets",n:"Coffret Cheveux Forts & Brillants",p:21000,tag:"3 produits",d:"Shampooing, masque et sérum restructurants, sans sulfates."}];
+const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString("fr-FR").replace(/\u202f/g," ")+" FCFA";
+let cart={};
+// render
+$("#catnav").innerHTML=CATS.map(c=>`<a href="#${c.id}" data-c="${c.id}">${c.name}</a>`).join("");
+$("#shop").innerHTML=CATS.map(c=>`<section class="cat ${c.id==="coffrets"?"coffret":""}" id="${c.id}"><div class="cat-head"><h2>${c.name}</h2><p>${c.sub}</p></div><div class="grid">`+
+ P.filter(p=>p.c===c.id).map(p=>`<article class="card"><div class="img"><img src="${IMG[p.id].s}" alt="${p.n}" style="object-fit:${IMG[p.id].f}"></div><div class="body">${p.tag?`<span class="tag">${p.tag}</span>`:""}<h3>${p.n}</h3><p class="desc">${p.d}</p><div class="row"><span class="price">${p.p.toLocaleString("fr-FR")} F<small>${p.v||""}</small></span><button class="add" data-id="${p.id}">Ajouter</button></div></div></article>`).join("")+`</div></section>`).join("");
+// scroll spy
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll("nav.cats a").forEach(a=>a.classList.toggle("on",a.dataset.c===e.target.id));const a=document.querySelector("nav.cats a.on");}}),{rootMargin:"-18% 0px -68% 0px"});
+document.querySelectorAll("section.cat").forEach(s=>io.observe(s));
+// cart
+const count=()=>Object.values(cart).reduce((a,b)=>a+b,0),sum=()=>Object.entries(cart).reduce((a,[id,q])=>a+P.find(p=>p.id===id).p*q,0);
+function upd(){ $("#fabtxt").textContent=`Mon panier (${count()}) • ${fmt(sum())}`;$("#tot").textContent=fmt(sum());$("#sum").style.display=count()?"":"none";
+ $("#lines").innerHTML=count()?Object.entries(cart).map(([id,q])=>{const p=P.find(x=>x.id===id);return `<div class="line"><img src="${IMG[id].s}" alt=""><div class="t"><b>${p.n}</b><span>${fmt(p.p)}</span><br><button class="rm" data-q="-999" data-id="${id}">Retirer</button></div><div class="qty"><button data-q="-1" data-id="${id}" aria-label="Retirer un">−</button><span>${q}</span><button data-q="1" data-id="${id}" aria-label="Ajouter un">+</button></div></div>`}).join(""):`<div class="empty">Votre panier est vide.<br>Choisissez un soin pour commencer.</div>`;}
+function add(id){cart[id]=(cart[id]||0)+1;upd();const f=$("#fab");f.classList.add("bump");setTimeout(()=>f.classList.remove("bump"),220)}
+function show(sh){hide();$("#veil").classList.add("open");$(sh).classList.add("open")}
+function hide(){document.querySelectorAll(".sheet").forEach(s=>s.classList.remove("open"));$("#veil").classList.remove("open")}
+document.addEventListener("click",e=>{
+ const a=e.target.closest(".add");
+ if(a){const p=P.find(x=>x.id===a.dataset.id);add(p.id);a.classList.add("done");a.textContent="Ajouté";setTimeout(()=>{a.classList.remove("done");a.textContent="Ajouter"},1200);return}
+ const q=e.target.closest("[data-q]");if(q){const id=q.dataset.id;cart[id]+=+q.dataset.q;if(cart[id]<=0)delete cart[id];upd();return}
+ if(e.target.closest("[data-close]")||e.target.id==="veil")hide();
+});
+function st(n){["#st1","#st2","#done"].forEach((x,i)=>$(x).classList.toggle("hidden",i!==n-1));$("#cartSheet").scrollTo({top:0})}
+$("#fab").onclick=()=>{st(1);show("#cartSheet")};$("#next").onclick=()=>st(2);$("#back").onclick=()=>st(1);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")hide()});
+document.querySelectorAll("[name=mode]").forEach(r=>r.onchange=()=>$("#addr").classList.toggle("hidden",r.value==="Retrait"&&r.checked));
+$("#order").onclick=()=>{
+ const err=$("#err"),mode=document.querySelector("[name=mode]:checked").value,nom=$("#nom").value.trim(),tel=$("#tel").value.trim();
+ const bad=!count()?"Ajoutez au moins un produit.":!nom||!tel?"Indiquez votre nom et votre téléphone.":mode==="Livraison"&&!$("#ville").value.trim()?"Indiquez votre ville ou quartier.":"";
+ if(bad){err.textContent=bad;err.classList.remove("hidden");return}if(!/^\+?[0-9\s().-]{8,20}$/.test(tel)){err.textContent="Vérifiez le numéro de téléphone indiqué.";err.classList.remove("hidden");return}err.classList.add("hidden");
+ const liv=mode==="Livraison"?`Livraison : ${$("#ville").value.trim()}${$("#rep").value.trim()?" — "+$("#rep").value.trim():""}`:"Retrait sur place";
+ const items=Object.entries(cart).map(([id,q])=>{const p=P.find(x=>x.id===id);return `${q}x ${p.n} — ${fmt(p.p*q)}`}).join("\n");
+ const note=$("#note").value.trim();
+ const t=`NOUVELLE COMMANDE — ÉCLAT D’IVOIRE\nClient : ${nom} (${tel})\n${liv}\n\nArticles commandés :\n${items}\n${note?`\nPrécision client : « ${note} »\n`:""}\nTotal : ${fmt(sum())}`;
+ $("#ticket").textContent=t;$("#wa").href=`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(t)}`;
+ st(3);
+};
+document.querySelectorAll("img[data-i]").forEach(i=>{i.src=IMG[i.dataset.i].s});
+(function(){const q=(sel,c,d)=>document.querySelectorAll(sel).forEach((e,i)=>{e.classList.add("rv");c&&e.classList.add(c);e.style.setProperty("--d",(d?(i%3)*.09:0)+"s")});
+q(".hero>div:first-child","l");q(".hero-vis","r");q(".promises");q(".cat-head");q(".grid .card","",1);q(".shop-img","l");q(".shop>div:last-child","r");q("footer");
+const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add("in");ob.unobserve(t);setTimeout(()=>{t.classList.remove("rv","in","l","r");t.style.removeProperty("--d")},1500)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+document.querySelectorAll(".rv").forEach(e=>ob.observe(e))})();
+upd();
+</script>
+</body>
+</html>
